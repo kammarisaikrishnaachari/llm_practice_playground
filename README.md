@@ -67,6 +67,8 @@ LLM_Prompting/
 ├── requirements.txt
 └── README.md
 ```
+## Screenshots 
+<img width="2932" height="1604" alt="image" src="https://github.com/user-attachments/assets/9f94edb3-dc4d-4abc-b1af-f4a20f7fcced" />
 
 ## Notes and limitations
 
